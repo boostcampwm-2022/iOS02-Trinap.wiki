@@ -7,3 +7,17 @@
 |:-:|:-:|:-:|:-:|
 |<image width="150" src="https://avatars.githubusercontent.com/u/27603734?v=4"/>|<image width="150" src="https://avatars.githubusercontent.com/u/89574881?v=4"/>|<image width="150" src="https://avatars.githubusercontent.com/u/77266017?v=4"/>|<image width="150" src="https://avatars.githubusercontent.com/u/7793506?v=4"/>|
 |[@yy0867](https://github.com/yy0867)|[@chansooo](https://github.com/chansooo)|[@d0yvn](https://github.com/d0yvn)|[@byeongjooyoo](https://github.com/byeongjooyoo)|
+
+## 그라운드 룰 🚦
+- [290km 그라운드 룰](https://github.com/boostcampwm-2022/iOS02-Trinap/wiki/Ground-Rule)
+- [컨벤션](https://github.com/boostcampwm-2022/iOS02-Trinap/wiki/%EC%BB%A8%EB%B2%A4%EC%85%98)
+
+## 회의록 🗓️
+|Week|Day1|Day2|Day3|Day4|Day5|
+|:-:|:-:|:-:|:-:|:-:|:-:|
+|Week 1||||||
+|Week 2||||||
+|Week 3||||||
+|Week 4||||||
+|Week 5||||||
+|Week 6||||||
