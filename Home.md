@@ -1,6 +1,7 @@
 # Trinap
 
 ![image](https://user-images.githubusercontent.com/27603734/200277055-fd64e53e-9901-4e8b-893a-1c028264500e.png)
+> _**여행을 추억하다 📷, Trinap**_
 
 ## 290km 팀 소개 👨‍👨‍👦‍👦
 |S007 김세영|S015 김찬수|S016 박도윤|S033 유병주|
