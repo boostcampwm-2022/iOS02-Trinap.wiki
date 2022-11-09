@@ -16,7 +16,7 @@
 ## 회의록 🗓️
 |Week|Day1|Day2|Day3|Day4|Day5|
 |:-:|:-:|:-:|:-:|:-:|:-:|
-|Week 1|[W1D1](https://versed-scribe-5cc.notion.site/W1D1-049ce9bb9df24d4391d1225389e678bc)|||||
+|Week 1|[📘](https://versed-scribe-5cc.notion.site/W1D1-049ce9bb9df24d4391d1225389e678bc)|[📘](https://versed-scribe-5cc.notion.site/W1D2-ed1612214e374877a4a381e97188fb92)|[📘](https://versed-scribe-5cc.notion.site/W1D3-2412eacb686f462dac021ce015eb2d7b)|||
 |Week 2||||||
 |Week 3||||||
 |Week 4||||||
