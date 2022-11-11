@@ -4,8 +4,7 @@
   <li><a href = "https://github.com/boostcampwm-2022/iOS02-Trinap/wiki/Git-Rule">Git Rule</li>
   <li><a href = "https://github.com/boostcampwm-2022/iOS02-Trinap/wiki/Convention">Convention</li>
 </ul>
-
-<h1> 
+ 
 <h1>트러블 슈팅</h1>
 <ul>
   <li><a href = "">1주차</li>
