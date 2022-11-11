@@ -5,7 +5,18 @@
   <li><a href = "https://github.com/boostcampwm-2022/iOS02-Trinap/wiki/Convention">Convention</li>
 </ul>
 
+<h1> 
 <h1>트러블 슈팅</h1>
+<ul>
+  <li><a href = "">1주차</li>
+  <li><a href = "">2주차</li>
+  <li><a href = "">3주차</li>
+  <li><a href = "">4주차</li>
+  <li><a href = "">5주차</li>
+  <li><a href = "">6주차</li>
+</ul>
+
+<h1>발표</h1>
 <ul>
   <li><a href = "">1주차</li>
   <li><a href = "">2주차</li>
