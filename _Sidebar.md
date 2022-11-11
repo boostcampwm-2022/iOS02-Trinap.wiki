@@ -1,3 +1,5 @@
+<h1><a href = "https://github.com/boostcampwm-2022/iOS02-Trinap">Home</h1>
+
 <h1> Ground Rule</h1>
 <ul>
   <li><a href = "https://github.com/boostcampwm-2022/iOS02-Trinap/wiki/%ED%8C%80-%EA%B7%9C%EC%B9%99">Team Rule</li>
@@ -6,7 +8,6 @@
 </ul>
 
 <h1>기록</h1>
-
 <details>
    <summary>회의록</summary>
 </details>
@@ -21,12 +22,12 @@
 
 <details>
    <summary>트러블 슈팅</summary>
-<li><a href = "https://github.com/boostcampwm-2022/iOS02-Trinap/wiki/1%EC%A3%BC%EC%B0%A8-%ED%8A%B8%EB%9F%AC%EB%B8%94-%EC%8A%88%ED%8C%85">1주차</li>
-  <li><a href = "">2주차</li>
-  <li><a href = "">3주차</li>
-  <li><a href = "">4주차</li>
-  <li><a href = "">5주차</li>
-  <li><a href = "">6주차</li>
+      <li><a href = "https://github.com/boostcampwm-2022/iOS02-Trinap/wiki/1%EC%A3%BC%EC%B0%A8-%ED%8A%B8%EB%9F%AC%EB%B8%94-%EC%8A%88%ED%8C%85">1주차</li>
+      <li><a href = "">2주차</li>
+     <li><a href = "">3주차</li>
+     <li><a href = "">4주차</li>
+     <li><a href = "">5주차</li>
+     <li><a href = "">6주차</li>
 </details>
 
 <h1>발표</h1>
