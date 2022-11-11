@@ -1,7 +1,7 @@
 # Trinap
 
 ![image](https://user-images.githubusercontent.com/27603734/200277055-fd64e53e-9901-4e8b-893a-1c028264500e.png)
-> _**여행을 추억하다 📷, Trinap**_
+> _**우리가 여행을 추억하는 방법 📷, Trinap**_
 
 ## 290km 팀 소개 👨‍👨‍👦‍👦
 |S007 김세영|S015 김찬수|S016 박도윤|S033 유병주|
@@ -16,7 +16,7 @@
 ## 회의록 🗓️
 |Week|Day1|Day2|Day3|Day4|Day5|
 |:-:|:-:|:-:|:-:|:-:|:-:|
-|Week 1|[📘](https://versed-scribe-5cc.notion.site/W1D1-049ce9bb9df24d4391d1225389e678bc)|[📘](https://versed-scribe-5cc.notion.site/W1D2-ed1612214e374877a4a381e97188fb92)|[📘](https://versed-scribe-5cc.notion.site/W1D3-2412eacb686f462dac021ce015eb2d7b)|[📘]()|[📘]()|
+|Week 1|[📘](https://versed-scribe-5cc.notion.site/W1D1-049ce9bb9df24d4391d1225389e678bc)|[📘](https://versed-scribe-5cc.notion.site/W1D2-ed1612214e374877a4a381e97188fb92)|[📘](https://versed-scribe-5cc.notion.site/W1D3-2412eacb686f462dac021ce015eb2d7b)|[📘](https://versed-scribe-5cc.notion.site/W1D4-8eace622b4534d44a55d24e8cdeb4dff)|[📘](https://versed-scribe-5cc.notion.site/W1D5-00c996ce4d704083ab593c2299a4d36d)|
 |Week 2|[📕]()|[📕]()|[📕]()|[📕]()|[📕]()|
 |Week 3|[📗]()|[📗]()|[📗]()|[📗]()|[📗]()|
 |Week 4|[📙]()|[📙]()|[📙]()|[📙]()|[📙]()|
