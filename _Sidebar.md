@@ -32,7 +32,7 @@
 
 <details>
     <summary>스프린트</summary>
-        <li><a href = "">1주차</li>
+        <li><a href = "https://github.com/boostcampwm-2022/iOS02-Trinap/wiki/%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8#2%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8">1주차</li>
         <li><a href = "">2주차</li>
         <li><a href = "">3주차</li>
         <li><a href = "">4주차</li>
