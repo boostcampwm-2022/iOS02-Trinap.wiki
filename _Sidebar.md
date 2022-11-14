@@ -30,6 +30,16 @@
      <li><a href = "">6주차</li>
 </details>
 
+<details>
+    <summary>스프린트</summary>
+        <li><a href = "">1주차</li>
+        <li><a href = "">2주차</li>
+        <li><a href = "">3주차</li>
+        <li><a href = "">4주차</li>
+        <li><a href = "">5주차</li>
+        <li><a href = "">6주차</li>
+</details>
+
 <h1>발표</h1>
 <ul>
   <li><a href = "">1주차</li>
