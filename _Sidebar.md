@@ -21,10 +21,6 @@
 </details>
 
 <details>
-   <summary>스크럼</summary>
-</details>
-
-<details>
    <summary>회고록</summary>
 </details>
 
