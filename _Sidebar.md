@@ -11,7 +11,7 @@
 <details>
    <summary>회의록</summary>
      <ul>
-       <li><a href = "https://versed-scribe-5cc.notion.site/Week1-9439c172e8964a54bb593568185f8355">1주차</li>
+       <li><a href = "https://github.com/boostcampwm-2022/iOS02-Trinap/wiki/1%EC%A3%BC%EC%B0%A8">1주차</li>
        <li><a href = "">2주차</li>
        <li><a href = "">3주차</li>
        <li><a href = "">4주차</li>
