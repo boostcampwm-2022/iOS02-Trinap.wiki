@@ -40,7 +40,7 @@
         <li><a href = "https://github.com/boostcampwm-2022/iOS02-Trinap/wiki/3%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8">3주차</li>
         <li><a href = "https://github.com/boostcampwm-2022/iOS02-Trinap/wiki/4%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8">4주차</li>
         <li><a href = "https://github.com/boostcampwm-2022/iOS02-Trinap/wiki/5%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8">5주차</li>
-        <li><a href = "">6주차</li>
+        <li><a href = "https://github.com/boostcampwm-2022/iOS02-Trinap/wiki/6%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8">6주차</li>
 </details>
 
 <h1>발표</h1>
