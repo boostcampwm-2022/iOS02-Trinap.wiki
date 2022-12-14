@@ -45,10 +45,10 @@
 
 <h1>발표</h1>
 <ul>
-  <li><a href = "">1주차</li>
-  <li><a href = "">2주차</li>
-  <li><a href = "">3주차</li>
-  <li><a href = "">4주차</li>
-  <li><a href = "">5주차</li>
-  <li><a href = "">6주차</li>
+  <li><a href = "https://docs.google.com/presentation/d/1bp8gwFPjjsQq9K1CCUtNkFe6ZX08hw6np4xEr3kB094/edit?usp=sharing">1주차</li>
+  <li><a href = "https://docs.google.com/presentation/d/1OCoMhuqWWasMOQDtnROBqXEFHP22dGwd7wafYFbTDy4/edit?usp=sharing">2주차</li>
+  <li><a href = "https://docs.google.com/presentation/d/1Un9Q893wsBWtrNDFTdydMztE1nQV9gwv7cgt87Y3IPA/edit?usp=sharing">3주차</li>
+  <li><a href = "https://docs.google.com/presentation/d/1T1TkJW3lCWGc0Aon_UwtZvdCMuBk0Vs2UQXV5F03mvk/edit?usp=sharing">4주차</li>
+  <li><a href = "https://docs.google.com/presentation/d/1sLfBRB6_lkj35Lp4WGnDufbhT2iFFb1k5PskLlvvQ74/edit?usp=sharing">5주차</li>
+  <li><a href = "https://docs.google.com/presentation/d/1K6i0-ejoLMZwboNP3Nd6Mzj3Y30_W6tKpUIQdkWzuyY/edit?usp=sharing">6주차</li>
 </ul>
