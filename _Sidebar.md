@@ -31,7 +31,7 @@
 
 <h3>기술 포스트 및 트러블 슈팅</h3>
 <ul>
-    <li><a href = "https://github.com/boostcampwm-2022/iOS02-Trinap/wiki/%EA%B8%B0%EC%88%A0-%ED%8F%AC%EC%8A%A4%ED%8A%B8-%EB%B0%8F-%ED%8A%B8%EB%9F%AC%EB%B8%94-%EC%8A%88%ED%8C%85">트러블 슈팅</li>
+    <li><a href = "https://github.com/boostcampwm-2022/iOS02-Trinap/wiki/%EA%B8%B0%EC%88%A0-%ED%8F%AC%EC%8A%A4%ED%8A%B8-%EB%B0%8F-%ED%8A%B8%EB%9F%AC%EB%B8%94-%EC%8A%88%ED%8C%85">기술 포스트</li>
 </ul>
 
 <h3>스프린트</h3>
