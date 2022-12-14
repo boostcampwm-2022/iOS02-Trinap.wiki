@@ -14,19 +14,10 @@
 - [컨벤션](https://github.com/boostcampwm-2022/iOS02-Trinap/wiki/%EC%BB%A8%EB%B2%A4%EC%85%98)
 
 ## 회의록 🗓️
-|Week|Day1|Day2|Day3|Day4|Day5|
+|Week1|Week2|Week3|Week4|Week5|Week6|
 |:-:|:-:|:-:|:-:|:-:|:-:|
-|Week 1|[📘](https://versed-scribe-5cc.notion.site/W1D1-049ce9bb9df24d4391d1225389e678bc)|[📘](https://versed-scribe-5cc.notion.site/W1D2-ed1612214e374877a4a381e97188fb92)|[📘](https://versed-scribe-5cc.notion.site/W1D3-2412eacb686f462dac021ce015eb2d7b)|[📘](https://versed-scribe-5cc.notion.site/W1D4-8eace622b4534d44a55d24e8cdeb4dff)|[📘](https://versed-scribe-5cc.notion.site/W1D5-00c996ce4d704083ab593c2299a4d36d)|
-|Week 2|[📕](https://versed-scribe-5cc.notion.site/W2D1-fc5dd4941ca84dbbb580cffd7f036278)|[📕]()|[📕]()|[📕]()|[📕]()|
-|Week 3|[📗]()|[📗]()|[📗]()|[📗]()|[📗]()|
-|Week 4|[📙]()|[📙]()|[📙]()|[📙]()|[📙]()|
-|Week 5|[📘]()|[📘]()|[📘]()|[📘]()|[📘]()|
-|Week 6|[📕]()|[📕]()|[📕]()|[📕]()|[📕]()|
-- [Week 1]
-- [Week 2]
-- [Week 2]
-- [Week 2]
-- [Week 2]
+|[📒](https://versed-scribe-5cc.notion.site/Week1-9439c172e8964a54bb593568185f8355)|[📕](https://versed-scribe-5cc.notion.site/Week2-8e48259f95aa41a084237903078e9496)|[📗](https://versed-scribe-5cc.notion.site/Week3-5695945696454deb86851426dd4c5f61)|[📘](https://versed-scribe-5cc.notion.site/Week4-98319c06aec54e149f7ff1090236c085)|[📙](https://versed-scribe-5cc.notion.site/Week5-48d2de4caa514312adf4a22144ca1e75)|[📓](https://versed-scribe-5cc.notion.site/Week6-c1c46b77650044069527b0835e5c6478)|
+
 
 ## 기술 포스트 및 트러블슈팅 📚
 [Trinap의 기술 포스트 및 트러블슈팅](https://github.com/boostcampwm-2022/iOS02-Trinap/wiki/%EA%B8%B0%EC%88%A0-%ED%8F%AC%EC%8A%A4%ED%8A%B8-%EB%B0%8F-%ED%8A%B8%EB%9F%AC%EB%B8%94-%EC%8A%88%ED%8C%85)
