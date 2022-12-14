@@ -12,7 +12,7 @@
 <h3>회의록</h3>
 <ul>
    <li><a href = "https://github.com/boostcampwm-2022/iOS02-Trinap/wiki/1%EC%A3%BC%EC%B0%A8">1주차</li>
-   <li><a href = "">2주차</li>
+   <li><a href = "https://github.com/boostcampwm-2022/iOS02-Trinap/wiki/2%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0%EB%A1%9D">2주차</li>
    <li><a href = "">3주차</li>
    <li><a href = "">4주차</li>
    <li><a href = "">5주차</li>
