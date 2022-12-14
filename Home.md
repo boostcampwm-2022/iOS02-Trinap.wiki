@@ -1,6 +1,6 @@
 # Trinap
 
-![image](https://user-images.githubusercontent.com/27603734/200277055-fd64e53e-9901-4e8b-893a-1c028264500e.png)
+![section1-radius](https://user-images.githubusercontent.com/27603734/207592268-4100eb84-a263-4423-a927-ee24177588b4.png)
 > _**우리가 여행을 추억하는 방법 📷, Trinap**_
 
 ## 290km 팀 소개 👨‍👨‍👦‍👦
