@@ -21,7 +21,7 @@
 
 <h3>회고록</h3>
 <ul>
-   <li><a href = "">1주차</li>
+   <li><a href = "https://github.com/boostcampwm-2022/iOS02-Trinap/wiki/1%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0%EB%A1%9D">1주차</li>
    <li><a href = "">2주차</li>
    <li><a href = "">3주차</li>
    <li><a href = "">4주차</li>
