@@ -8,35 +8,40 @@
 </ul>
 
 <h1>기록</h1>
-<details>
-   <summary>회의록</summary>
-     <ul>
-       <li><a href = "https://github.com/boostcampwm-2022/iOS02-Trinap/wiki/1%EC%A3%BC%EC%B0%A8">1주차</li>
-       <li><a href = "">2주차</li>
-       <li><a href = "">3주차</li>
-       <li><a href = "">4주차</li>
-       <li><a href = "">5주차</li>
-       <li><a href = "">6주차</li>
+
+<h3>회의록</h3>
+<ul>
+   <li><a href = "https://github.com/boostcampwm-2022/iOS02-Trinap/wiki/1%EC%A3%BC%EC%B0%A8">1주차</li>
+   <li><a href = "">2주차</li>
+   <li><a href = "">3주차</li>
+   <li><a href = "">4주차</li>
+   <li><a href = "">5주차</li>
+   <li><a href = "">6주차</li>
 </ul>
-</details>
 
-<details>
-   <summary>회고록</summary>
-</details>
+<h3>회고록</h3>
+<ul>
+   <li><a href = "">1주차</li>
+   <li><a href = "">2주차</li>
+   <li><a href = "">3주차</li>
+   <li><a href = "">4주차</li>
+   <li><a href = "">5주차</li>
+   <li><a href = "">6주차</li>
+</ul>
 
-<details>
-   <summary>기술 포스트 및 트러블 슈팅</summary>
-        <p><a href = "https://github.com/boostcampwm-2022/iOS02-Trinap/wiki/%EA%B8%B0%EC%88%A0-%ED%8F%AC%EC%8A%A4%ED%8A%B8-%EB%B0%8F-%ED%8A%B8%EB%9F%AC%EB%B8%94-%EC%8A%88%ED%8C%85">트러블 슈팅</p>
-</details>
+<h3>기술 포스트 및 트러블 슈팅</h3>
+<ul>
+    <li><a href = "https://github.com/boostcampwm-2022/iOS02-Trinap/wiki/%EA%B8%B0%EC%88%A0-%ED%8F%AC%EC%8A%A4%ED%8A%B8-%EB%B0%8F-%ED%8A%B8%EB%9F%AC%EB%B8%94-%EC%8A%88%ED%8C%85">트러블 슈팅</li>
+</ul>
 
-<details>
-    <summary>스프린트</summary>
-        <li><a href = "https://github.com/boostcampwm-2022/iOS02-Trinap/wiki/2%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8">2주차</li>
-        <li><a href = "https://github.com/boostcampwm-2022/iOS02-Trinap/wiki/3%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8">3주차</li>
-        <li><a href = "https://github.com/boostcampwm-2022/iOS02-Trinap/wiki/4%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8">4주차</li>
-        <li><a href = "https://github.com/boostcampwm-2022/iOS02-Trinap/wiki/5%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8">5주차</li>
-        <li><a href = "https://github.com/boostcampwm-2022/iOS02-Trinap/wiki/6%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8">6주차</li>
-</details>
+<h3>스프린트</h3>
+<ul>
+    <li><a href = "https://github.com/boostcampwm-2022/iOS02-Trinap/wiki/2%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8">2주차</li>
+    <li><a href = "https://github.com/boostcampwm-2022/iOS02-Trinap/wiki/3%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8">3주차</li>
+    <li><a href = "https://github.com/boostcampwm-2022/iOS02-Trinap/wiki/4%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8">4주차</li>
+    <li><a href = "https://github.com/boostcampwm-2022/iOS02-Trinap/wiki/5%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8">5주차</li>
+    <li><a href = "https://github.com/boostcampwm-2022/iOS02-Trinap/wiki/6%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8">6주차</li>
+</ul>
 
 <h1>발표</h1>
 <ul>
